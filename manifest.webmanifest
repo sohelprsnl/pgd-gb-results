@@ -1,0 +1,16 @@
+{
+  "name": "PGDGB-Batch-11 (Unofficial)",
+  "short_name": "PGDGB-B11",
+  "description": "Unofficial result checker for PGD-GB Batch 11 (IBA-DU, SICIP).",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#14683C",
+  "theme_color": "#14683C",
+  "icons": [
+    { "src": "pwa-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "pwa-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "pwa-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
